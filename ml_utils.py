@@ -1,5 +1,6 @@
 
 # ml_utils.py - Malligai Fibernet ML helper functions (written by the previous developer)
+
 from sklearn.model_selection import train_test_split
 from sklearn.preprocessing import StandardScaler
 
@@ -8,7 +9,7 @@ LABELS = {"yes": 1, "no": 0}
 
 def encode_labels(values):
     """Turn answers such as 'Yes', ' no ', 'YES' into 1 / 0 (ignore case and spaces)."""
-    return [LABELS[v] for v in values]
+    return [LABELS[v.strip().lower()] for v in values]
 
 
 def split_and_scale(X, y, test_size=0.25, seed=42):
