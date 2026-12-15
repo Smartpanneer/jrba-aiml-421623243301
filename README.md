@@ -82,3 +82,14 @@ python -m pytest -v
 ```
 
 All 18 tests passed in the local environment.
+
+## Learning Outcomes
+
+Through this assessment, I gained practical experience in:
+
+- Cleaning and preprocessing customer datasets.
+- Building and evaluating machine learning models.
+- Understanding customer churn prediction.
+- Evaluating model performance and fairness.
+- Classifying support tickets using NLP techniques.
+- Writing and executing automated tests using Pytest.
