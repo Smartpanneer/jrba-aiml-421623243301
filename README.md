@@ -1,7 +1,7 @@
 # JRBA AI/ML Developer Practical Assessment
 
-**Name:** SOUNDARIYA S  
-**Register Number:** 421623243054  
+**Name:** PANNERSELVAM S  
+**Register Number:** 421623243301  
 **College Code:** 1412
 
 ## Project Overview
@@ -11,19 +11,19 @@ This project is part of the JRBA Section 2 AI/ML Developer practical assessment.
 ## Project Structure
 
 ```text
-jrba-aiml-421623243054/
+jrba-aiml-421623243301/
 │
 ├── data/
 │   ├── customers.csv
 │   └── tickets.csv
 │
-├── out/
 ├── tests/
 ├── prep.py
 ├── train.py
 ├── tickets.py
 ├── ml_utils.py
 ├── MODEL_CARD.md
+├── BUGS.md
 ├── requirements.txt
 └── README.md
 ```
@@ -36,7 +36,7 @@ Create and activate a virtual environment, then install the required packages:
 python -m venv .venv
 ```
 
-Windows:
+**Windows:**
 
 ```powershell
 .venv\Scripts\activate
@@ -70,3 +70,15 @@ pip install -r requirements.txt
 ## Project Status
 
 Tasks 1, 2 and 3 have been implemented and their expected output checks have been verified. Task 4 covers debugging, automated testing and version control.
+
+## Testing
+
+Automated tests are implemented using Pytest.
+
+Run the tests using:
+
+```bash
+python -m pytest -v
+```
+
+All 18 tests passed in the local environment.
